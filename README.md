@@ -2,7 +2,7 @@
 
 # Hey, I'm Fran 👋
 
-### Web Application Development Student | 
+### Web Application Development Student | Aspiring Cybersecurity Professional
 
 📍 Málaga, Spain
 
@@ -16,9 +16,16 @@
 
 I'm Fran, a **second-year Web Application Development (DAW) student at MEDAC Davante**, based in Málaga, Spain.
 
+My journey in programming began at **CPIFP Alan Turing in Campanillas (Málaga)**. I'm now in my **third year of learning and growing in the world of programming**, continuing to develop my skills in web development, systems and technology.
+
 I'm passionate about technology, web development, Linux and the world of cybersecurity. I enjoy learning by building projects, experimenting with different tools and solving technical problems.
 
 Outside the tech world, I'm also a **DJ**, performing at clubs and events. Music, motorsports and videogames are some of my biggest interests.
+
+## 🎓 Education
+
+- **MEDAC Davante** — Higher Vocational Training in Web Application Development (DAW), currently in the second year.
+- **CPIFP Alan Turing** — Previous studies in programming, in Campanillas, Málaga.
 
 ## 🛠️ Technologies & Tools
 
