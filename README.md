@@ -18,7 +18,7 @@ I'm Fran, a **second-year Web Application Development (DAW) student at MEDAC Dav
 
 My journey in programming began at **CPIFP Alan Turing in Campanillas (Málaga)**. I'm now in my **third year of learning and growing in the world of programming**, continuing to develop my skills in web development, systems and technology.
 
-I'm passionate about technology, web development, Linux and the world of cybersecurity. I enjoy learning by building projects, experimenting with different tools and solving technical problems.
+My main interests include web development, Linux and cybersecurity. I enjoy learning by building projects, experimenting with different tools and solving technical problems.
 
 Outside the tech world, I'm also a **DJ**, performing at clubs and events. Music, motorsports and videogames are some of my biggest interests.
 
