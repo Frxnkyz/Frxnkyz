@@ -1,20 +1,80 @@
-### Hi there 👋, Im Fran🏍️
-I'm from Málaga, Spain.
+<div align="center">
 
-I`m currently studying 2nd year of WEB APPLICATION DEVELOPMENT at MEDAC Davante.
+# Hey, I'm Fran 👋
 
-**→Status:** 
-Studing Web application development on Medac Davante
+### Web Application Development Student | Aspiring Cybersecurity Professional
 
+📍 Málaga, Spain
 
-**→About me :**
- I'm 23 years old and I love motorsports , I dedicate my free time to the world of music as a DJ working on clubs and festivals.
- Ever since I was a child, I,ve been addicted to the world of videogames. I still play and watch world competitions.
+[![GitHub](https://img.shields.io/badge/GitHub-Frxnkyz-181717?style=for-the-badge&logo=github)](https://github.com/Frxnkyz)
 
- 
- **→My Goals :**
- To Become a Web application developer and do CiberSecurity the next year.
+</div>
 
+---
 
+## 👨‍💻 About Me
 
+I'm Fran, a **second-year Web Application Development (DAW) student at MEDAC Davante**, based in Málaga, Spain.
 
+I'm passionate about technology, web development, Linux and the world of cybersecurity. I enjoy learning by building projects, experimenting with different tools and solving technical problems.
+
+Outside the tech world, I'm also a **DJ**, performing at clubs and events. Music, motorsports and videogames are some of my biggest interests.
+
+## 🛠️ Technologies & Tools
+
+The technologies and tools I've worked with during my studies and personal projects include:
+
+**Frontend**
+- HTML5
+- CSS3
+- JavaScript
+- Bootstrap 5
+
+**Backend & Databases**
+- PHP
+- MySQL / MariaDB
+
+**Systems & Infrastructure**
+- Linux
+- Apache
+- Docker
+- VirtualBox
+- AWS EC2
+- DNS (BIND9)
+
+**Development Tools**
+- Git & GitHub
+- Visual Studio Code
+- XAMPP
+
+## 🚀 Projects & Learning
+
+Some of the areas I've explored through coursework and personal practice:
+
+- **Web development:** CRUD applications using PHP, JavaScript and database integration.
+- **Web storage:** Cookies, LocalStorage, Session Storage and IndexedDB.
+- **Infrastructure:** Linux server administration, Apache virtual hosts, DNS configuration and Docker environments.
+- **Cloud:** Deploying and configuring web and database servers with AWS EC2.
+- **Cybersecurity:** Linux security practices and asymmetric encryption using GPG.
+
+You can find my code and experiments in the repositories on my profile.
+
+## 🎯 Goals
+
+I'm focused on completing my DAW studies and continuing my education in **Cybersecurity**.
+
+My long-term goal is to combine my development and systems knowledge with cybersecurity skills and build a career in the security field.
+
+## 🎧 Beyond Coding
+
+When I'm not coding, I'm working on my DJ project **FØRE**, exploring electronic music and performing at events.
+
+I also enjoy motorsports and videogames.
+
+---
+
+<div align="center">
+
+### Thanks for visiting my profile! 🚀
+
+</div>
