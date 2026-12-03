@@ -2,7 +2,7 @@
 
 # Hey, I'm Fran 👋
 
-### Web Application Development Student | Aspiring Cybersecurity Professional
+### Web Application Development Student | 
 
 📍 Málaga, Spain
 
